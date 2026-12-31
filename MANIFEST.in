@@ -1,0 +1,6 @@
+include uv.lock CITATION.cff LICENSE docs/benchmarks.md
+include tests/conftest.py
+include tests/golden/*.json
+include loop_equations/benchmarks/multimatrix_closure/README.md
+include wolfram/README.md wolfram/LoadLoopEquationData.wl
+include wolfram/data/README.md

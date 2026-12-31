@@ -1,0 +1,1797 @@
+{
+  "correlator_level": 2,
+  "deduplicate": true,
+  "full_solution_seconds": 7.613237707992084,
+  "generation": {
+    "correlator_count": 24,
+    "levels": {
+      "correlator_equations": {
+        "max_correlator_loop_function_level": 4
+      },
+      "correlator_variation_level": 2,
+      "resolvent_equations": {
+        "max_correlator_loop_function_level": 4,
+        "max_resolvent_loop_function_level": 5
+      },
+      "resolvent_variation_level": 3
+    },
+    "raw_correlator_count": 39,
+    "raw_resolvent_count": 129,
+    "resolvent_count": 126,
+    "seconds": 0.26076020899927244
+  },
+  "max_level": 5,
+  "model": "three_state_potts",
+  "resolvent_level": 3,
+  "solver_checkpoint": {
+    "closure_start_level": 2,
+    "curve_fxy": "-5*p__0**2 - 4*p__0*y**3 - 16*p__0*y**2 - 18*p__0*y - 44*p__0/27 - 8*p__0_1*y**2 - 32*p__0_1*y - 316*p__0_1/9 + 8*p__0_1_0_1 - 8*p__0_1_2*y - 16*p__0_1_2 + x**6 - 6*x**5*y - 8*x**5 + 13*x**4*y**2 + 28*x**4*y + 18*x**4 - 12*x**3*y**3 - 64*x**3*y**2/3 - 8*x**3*y - 32*x**3/27 + 4*x**2*y**4 - 12*x**2*y**3 - 182*x**2*y**2/3 - 652*x**2*y/9 - 709*x**2/27 + 40*x*y**4/3 + 124*x*y**3/3 + 1304*x*y**2/27 + 746*x*y/27 + 184*x/27 - 8*y**5/3 - 76*y**4/9 - 100*y**3/9 - 64*y**2/9 + 188*y/27 + 404/27",
+    "curve_fxy_convention": "F(x,y) = P(x, t3*x**2 + t2*x - y), so F(x, G_1^0(x)) = 0",
+    "curve_fxy_degrees": {
+      "x": 6,
+      "y": 5
+    },
+    "curve_fxy_normalization": "coefficient 1 for the term with highest exponent",
+    "curve_normalization": "coefficient 1 for the term with highest exponent",
+    "equations_for_spectral_count": 2,
+    "final_curve_source": "numeric_scout",
+    "final_linear_pre_eliminate": false,
+    "full_solution_seconds": 7.613237707992084,
+    "linear_levels": [
+      5,
+      4,
+      3
+    ],
+    "minimal_resolvent_sources_for_spectral": {
+      "equation_count": 14,
+      "index_space": "post_symmetry_resolvent_equations",
+      "max_correlator_loop_function_level": 4,
+      "max_resolvent_loop_function_level": 5,
+      "max_variation_level": 3,
+      "raw_loop_equation_sources": [
+        {
+          "matrix_index": 0,
+          "raw_index": 1,
+          "source_index": 1,
+          "variation": {
+            "left": [],
+            "right": []
+          },
+          "variation_index": 1,
+          "variation_level": 0
+        },
+        {
+          "matrix_index": 1,
+          "raw_index": 2,
+          "source_index": 2,
+          "variation": {
+            "left": [],
+            "right": []
+          },
+          "variation_index": 1,
+          "variation_level": 0
+        },
+        {
+          "matrix_index": 0,
+          "raw_index": 4,
+          "source_index": 3,
+          "variation": {
+            "left": [
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 2,
+          "variation_level": 1
+        },
+        {
+          "matrix_index": 2,
+          "raw_index": 6,
+          "source_index": 5,
+          "variation": {
+            "left": [
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 2,
+          "variation_level": 1
+        },
+        {
+          "matrix_index": 0,
+          "raw_index": 10,
+          "source_index": 6,
+          "variation": {
+            "left": [
+              0,
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 4,
+          "variation_level": 2
+        },
+        {
+          "matrix_index": 1,
+          "raw_index": 11,
+          "source_index": 7,
+          "variation": {
+            "left": [
+              0,
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 4,
+          "variation_level": 2
+        },
+        {
+          "matrix_index": 1,
+          "raw_index": 17,
+          "source_index": 10,
+          "variation": {
+            "left": [
+              1,
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 6,
+          "variation_level": 2
+        },
+        {
+          "matrix_index": 0,
+          "raw_index": 19,
+          "source_index": 12,
+          "variation": {
+            "left": [
+              1,
+              2
+            ],
+            "right": []
+          },
+          "variation_index": 7,
+          "variation_level": 2
+        },
+        {
+          "matrix_index": 1,
+          "raw_index": 29,
+          "source_index": 16,
+          "variation": {
+            "left": [
+              1
+            ],
+            "right": [
+              1
+            ]
+          },
+          "variation_index": 10,
+          "variation_level": 2
+        },
+        {
+          "matrix_index": 0,
+          "raw_index": 31,
+          "source_index": 18,
+          "variation": {
+            "left": [
+              1
+            ],
+            "right": [
+              2
+            ]
+          },
+          "variation_index": 11,
+          "variation_level": 2
+        },
+        {
+          "matrix_index": 0,
+          "raw_index": 49,
+          "source_index": 26,
+          "variation": {
+            "left": [
+              0,
+              1,
+              2
+            ],
+            "right": []
+          },
+          "variation_index": 17,
+          "variation_level": 3
+        },
+        {
+          "matrix_index": 0,
+          "raw_index": 58,
+          "source_index": 29,
+          "variation": {
+            "left": [
+              1,
+              0,
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 20,
+          "variation_level": 3
+        },
+        {
+          "matrix_index": 1,
+          "raw_index": 62,
+          "source_index": 33,
+          "variation": {
+            "left": [
+              1,
+              0,
+              2
+            ],
+            "right": []
+          },
+          "variation_index": 21,
+          "variation_level": 3
+        },
+        {
+          "matrix_index": 2,
+          "raw_index": 99,
+          "source_index": 52,
+          "variation": {
+            "left": [
+              0,
+              1
+            ],
+            "right": [
+              2
+            ]
+          },
+          "variation_index": 33,
+          "variation_level": 3
+        }
+      ],
+      "resolvent_loop_equations": [
+        {
+          "equation": "-omega**2 + omega*t2*z + omega*t3*z**2 - omega*z - 2*omega__1 - p__0*t3 - t2 - t3*z + 1",
+          "equivalent_matrix_indices": [
+            0
+          ],
+          "equivalent_raw_source_indices": [
+            1
+          ],
+          "equivalent_variation_indices": [
+            1
+          ],
+          "matrix_index": 0,
+          "pre_symmetry_source_count": 1,
+          "pre_symmetry_source_indices": [
+            1
+          ],
+          "raw_source_index": 1,
+          "source_count": 1,
+          "source_index": 1,
+          "variation": {
+            "left": [],
+            "right": []
+          },
+          "variation_index": 1,
+          "variation_level": 0
+        },
+        {
+          "equation": "-omega*z + omega__1*t2 - 2*omega__1 + omega__1_1*t3 + 1",
+          "equivalent_matrix_indices": [
+            1,
+            2
+          ],
+          "equivalent_raw_source_indices": [
+            2,
+            3
+          ],
+          "equivalent_variation_indices": [
+            1
+          ],
+          "matrix_index": 1,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            2,
+            3
+          ],
+          "raw_source_index": 2,
+          "source_count": 2,
+          "source_index": 2,
+          "variation": {
+            "left": [],
+            "right": []
+          },
+          "variation_index": 1,
+          "variation_level": 0
+        },
+        {
+          "equation": "-omega*omega__1 + omega__1*t2*z + omega__1*t3*z**2 - omega__1*z - omega__1_1 - omega__1_2 - p__0*t2 - p__0*t3*z + p__0 - p__0_1*t3",
+          "equivalent_matrix_indices": [
+            0
+          ],
+          "equivalent_raw_source_indices": [
+            4,
+            7
+          ],
+          "equivalent_variation_indices": [
+            2,
+            3
+          ],
+          "matrix_index": 0,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            4,
+            7
+          ],
+          "raw_source_index": 4,
+          "source_count": 2,
+          "source_index": 3,
+          "variation": {
+            "left": [
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 2,
+          "variation_level": 1
+        },
+        {
+          "equation": "-omega__1*z - omega__1_1 + omega__1_1_2*t3 + omega__1_2*t2 - omega__1_2 + p__0",
+          "equivalent_matrix_indices": [
+            1,
+            2
+          ],
+          "equivalent_raw_source_indices": [
+            6,
+            8
+          ],
+          "equivalent_variation_indices": [
+            2,
+            3
+          ],
+          "matrix_index": 2,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            6,
+            8
+          ],
+          "raw_source_index": 6,
+          "source_count": 2,
+          "source_index": 5,
+          "variation": {
+            "left": [
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 2,
+          "variation_level": 1
+        },
+        {
+          "equation": "-omega*omega__1*z + omega*p__0 + omega__1*t2*z**2 + omega__1*t3*z**3 - omega__1*z**2 - omega__1 - omega__1_0_1 - omega__1_0_2 - p__0*t2*z - p__0*t3*z**2 + p__0*z - p__0_0_1*t3 - p__0_1*t2 - p__0_1*t3*z + p__0_1",
+          "equivalent_matrix_indices": [
+            0
+          ],
+          "equivalent_raw_source_indices": [
+            10,
+            13
+          ],
+          "equivalent_variation_indices": [
+            4,
+            5
+          ],
+          "matrix_index": 0,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            10,
+            13
+          ],
+          "raw_source_index": 10,
+          "source_count": 2,
+          "source_index": 6,
+          "variation": {
+            "left": [
+              0,
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 4,
+          "variation_level": 2
+        },
+        {
+          "equation": "-omega*p__0 - omega__1*z**2 + omega__1_0_1*t2 - omega__1_0_1 + omega__1_0_1_1*t3 - omega__1_0_2 + p__0*z + p__0_1",
+          "equivalent_matrix_indices": [
+            1,
+            2
+          ],
+          "equivalent_raw_source_indices": [
+            11,
+            15
+          ],
+          "equivalent_variation_indices": [
+            4,
+            5
+          ],
+          "matrix_index": 1,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            11,
+            15
+          ],
+          "raw_source_index": 11,
+          "source_count": 2,
+          "source_index": 7,
+          "variation": {
+            "left": [
+              0,
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 4,
+          "variation_level": 2
+        },
+        {
+          "equation": "-omega*p__0 - omega__1 - omega__1_1*z + omega__1_1_1*t2 - omega__1_1_1 + omega__1_1_1_1*t3 - omega__1_1_2 + p__0_0",
+          "equivalent_matrix_indices": [
+            1,
+            2
+          ],
+          "equivalent_raw_source_indices": [
+            17,
+            27
+          ],
+          "equivalent_variation_indices": [
+            6,
+            9
+          ],
+          "matrix_index": 1,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            17,
+            27
+          ],
+          "raw_source_index": 17,
+          "source_count": 2,
+          "source_index": 10,
+          "variation": {
+            "left": [
+              1,
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 6,
+          "variation_level": 2
+        },
+        {
+          "equation": "-omega*omega__1_2 - omega__1_1_2 + omega__1_2*t2*z + omega__1_2*t3*z**2 - omega__1_2*z - omega__1_2_1 - p__0_1*t2 - p__0_1*t3*z + p__0_1 - p__0_1_2*t3",
+          "equivalent_matrix_indices": [
+            0
+          ],
+          "equivalent_raw_source_indices": [
+            19,
+            22
+          ],
+          "equivalent_variation_indices": [
+            7,
+            8
+          ],
+          "matrix_index": 0,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            19,
+            22
+          ],
+          "raw_source_index": 19,
+          "source_count": 2,
+          "source_index": 12,
+          "variation": {
+            "left": [
+              1,
+              2
+            ],
+            "right": []
+          },
+          "variation_index": 7,
+          "variation_level": 2
+        },
+        {
+          "equation": "-2*omega__1 - omega__1_0_1 + omega__1_1_1*t2 - omega__1_1_1 + omega__1_1_1_1*t3 - omega__1_2_1",
+          "equivalent_matrix_indices": [
+            1,
+            2
+          ],
+          "equivalent_raw_source_indices": [
+            29,
+            39
+          ],
+          "equivalent_variation_indices": [
+            10,
+            13
+          ],
+          "matrix_index": 1,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            29,
+            36
+          ],
+          "raw_source_index": 29,
+          "source_count": 2,
+          "source_index": 16,
+          "variation": {
+            "left": [
+              1
+            ],
+            "right": [
+              1
+            ]
+          },
+          "variation_index": 10,
+          "variation_level": 2
+        },
+        {
+          "equation": "-omega__1**2 + omega__1_0_0_2*t3 + omega__1_0_2*t2 - omega__1_0_2 - 2*omega__1_1_2",
+          "equivalent_matrix_indices": [
+            0
+          ],
+          "equivalent_raw_source_indices": [
+            31,
+            34
+          ],
+          "equivalent_variation_indices": [
+            11,
+            12
+          ],
+          "matrix_index": 0,
+          "pre_symmetry_source_count": 1,
+          "pre_symmetry_source_indices": [
+            31
+          ],
+          "raw_source_index": 31,
+          "source_count": 2,
+          "source_index": 18,
+          "variation": {
+            "left": [
+              1
+            ],
+            "right": [
+              2
+            ]
+          },
+          "variation_index": 11,
+          "variation_level": 2
+        },
+        {
+          "equation": "-omega*omega__1_2*z + omega*p__0_1 - omega__1_0_1_2 - omega__1_0_2_1 + omega__1_2*t2*z**2 + omega__1_2*t3*z**3 - omega__1_2*z**2 - omega__1_2 - p__0_0_1_2*t3 - p__0_1*t2*z - p__0_1*t3*z**2 + p__0_1*z - p__0_1_2*t2 - p__0_1_2*t3*z + p__0_1_2",
+          "equivalent_matrix_indices": [
+            0
+          ],
+          "equivalent_raw_source_indices": [
+            49,
+            52
+          ],
+          "equivalent_variation_indices": [
+            17,
+            18
+          ],
+          "matrix_index": 0,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            46,
+            49
+          ],
+          "raw_source_index": 49,
+          "source_count": 2,
+          "source_index": 26,
+          "variation": {
+            "left": [
+              0,
+              1,
+              2
+            ],
+            "right": []
+          },
+          "variation_index": 17,
+          "variation_level": 3
+        },
+        {
+          "equation": "-omega*omega__1_0_1 - omega__1*p__0 + omega__1_0_1*t2*z + omega__1_0_1*t3*z**2 - omega__1_0_1*z - omega__1_0_1_1 - omega__1_0_1_2 - p__0_0_1*t2 - p__0_0_1*t3*z + p__0_0_1 - p__0_1_0_1*t3",
+          "equivalent_matrix_indices": [
+            0
+          ],
+          "equivalent_raw_source_indices": [
+            58,
+            79
+          ],
+          "equivalent_variation_indices": [
+            20,
+            27
+          ],
+          "matrix_index": 0,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            55,
+            76
+          ],
+          "raw_source_index": 58,
+          "source_count": 2,
+          "source_index": 29,
+          "variation": {
+            "left": [
+              1,
+              0,
+              1
+            ],
+            "right": []
+          },
+          "variation_index": 20,
+          "variation_level": 3
+        },
+        {
+          "equation": "-omega__1*z - omega__1_0_2*z - omega__1_0_2_1 + omega__1_0_2_2*t2 - omega__1_0_2_2 + omega__1_0_2_2_2*t3 + p__0 + p__0_1_2",
+          "equivalent_matrix_indices": [
+            1,
+            2
+          ],
+          "equivalent_raw_source_indices": [
+            62,
+            78
+          ],
+          "equivalent_variation_indices": [
+            21,
+            26
+          ],
+          "matrix_index": 1,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            59,
+            75
+          ],
+          "raw_source_index": 62,
+          "source_count": 2,
+          "source_index": 33,
+          "variation": {
+            "left": [
+              1,
+              0,
+              2
+            ],
+            "right": []
+          },
+          "variation_index": 21,
+          "variation_level": 3
+        },
+        {
+          "equation": "-omega__1*z - omega__1_0_0_2 - omega__1_0_1_2 + omega__1_0_2_2*t2 - omega__1_0_2_2 + omega__1_0_2_2_2*t3 + p__0",
+          "equivalent_matrix_indices": [
+            1,
+            2
+          ],
+          "equivalent_raw_source_indices": [
+            99,
+            101
+          ],
+          "equivalent_variation_indices": [
+            33,
+            34
+          ],
+          "matrix_index": 2,
+          "pre_symmetry_source_count": 2,
+          "pre_symmetry_source_indices": [
+            96,
+            98
+          ],
+          "raw_source_index": 99,
+          "source_count": 2,
+          "source_index": 52,
+          "variation": {
+            "left": [
+              0,
+              1
+            ],
+            "right": [
+              2
+            ]
+          },
+          "variation_index": 33,
+          "variation_level": 3
+        }
+      ],
+      "source_indices": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        10,
+        12,
+        16,
+        18,
+        26,
+        29,
+        33,
+        52
+      ],
+      "variation_count": 14,
+      "variations": [
+        {
+          "left": [],
+          "level": 0,
+          "matrix_index": 0,
+          "raw_index": 1,
+          "right": [],
+          "source_index": 1,
+          "variation_index": 1
+        },
+        {
+          "left": [],
+          "level": 0,
+          "matrix_index": 1,
+          "raw_index": 2,
+          "right": [],
+          "source_index": 2,
+          "variation_index": 1
+        },
+        {
+          "left": [
+            1
+          ],
+          "level": 1,
+          "matrix_index": 0,
+          "raw_index": 4,
+          "right": [],
+          "source_index": 3,
+          "variation_index": 2
+        },
+        {
+          "left": [
+            1
+          ],
+          "level": 1,
+          "matrix_index": 2,
+          "raw_index": 6,
+          "right": [],
+          "source_index": 5,
+          "variation_index": 2
+        },
+        {
+          "left": [
+            0,
+            1
+          ],
+          "level": 2,
+          "matrix_index": 0,
+          "raw_index": 10,
+          "right": [],
+          "source_index": 6,
+          "variation_index": 4
+        },
+        {
+          "left": [
+            0,
+            1
+          ],
+          "level": 2,
+          "matrix_index": 1,
+          "raw_index": 11,
+          "right": [],
+          "source_index": 7,
+          "variation_index": 4
+        },
+        {
+          "left": [
+            1,
+            1
+          ],
+          "level": 2,
+          "matrix_index": 1,
+          "raw_index": 17,
+          "right": [],
+          "source_index": 10,
+          "variation_index": 6
+        },
+        {
+          "left": [
+            1,
+            2
+          ],
+          "level": 2,
+          "matrix_index": 0,
+          "raw_index": 19,
+          "right": [],
+          "source_index": 12,
+          "variation_index": 7
+        },
+        {
+          "left": [
+            1
+          ],
+          "level": 2,
+          "matrix_index": 1,
+          "raw_index": 29,
+          "right": [
+            1
+          ],
+          "source_index": 16,
+          "variation_index": 10
+        },
+        {
+          "left": [
+            1
+          ],
+          "level": 2,
+          "matrix_index": 0,
+          "raw_index": 31,
+          "right": [
+            2
+          ],
+          "source_index": 18,
+          "variation_index": 11
+        },
+        {
+          "left": [
+            0,
+            1,
+            2
+          ],
+          "level": 3,
+          "matrix_index": 0,
+          "raw_index": 49,
+          "right": [],
+          "source_index": 26,
+          "variation_index": 17
+        },
+        {
+          "left": [
+            1,
+            0,
+            1
+          ],
+          "level": 3,
+          "matrix_index": 0,
+          "raw_index": 58,
+          "right": [],
+          "source_index": 29,
+          "variation_index": 20
+        },
+        {
+          "left": [
+            1,
+            0,
+            2
+          ],
+          "level": 3,
+          "matrix_index": 1,
+          "raw_index": 62,
+          "right": [],
+          "source_index": 33,
+          "variation_index": 21
+        },
+        {
+          "left": [
+            0,
+            1
+          ],
+          "level": 3,
+          "matrix_index": 2,
+          "raw_index": 99,
+          "right": [
+            2
+          ],
+          "source_index": 52,
+          "variation_index": 33
+        }
+      ]
+    },
+    "numeric_scout_subset": {
+      "Applied": true,
+      "Reason": "DirectOneVariableResultant",
+      "Used": true,
+      "critical_pair_indices": [
+        1,
+        7
+      ],
+      "critical_pair_size": 2,
+      "input_correlator_count": 7,
+      "input_resolvent_count": 64,
+      "minimal_resolvent_sources_for_spectral": {
+        "equation_count": 14,
+        "index_space": "post_symmetry_resolvent_equations",
+        "max_correlator_loop_function_level": 4,
+        "max_resolvent_loop_function_level": 5,
+        "max_variation_level": 3,
+        "raw_loop_equation_sources": [
+          {
+            "matrix_index": 0,
+            "raw_index": 1,
+            "source_index": 1,
+            "variation": {
+              "left": [],
+              "right": []
+            },
+            "variation_index": 1,
+            "variation_level": 0
+          },
+          {
+            "matrix_index": 1,
+            "raw_index": 2,
+            "source_index": 2,
+            "variation": {
+              "left": [],
+              "right": []
+            },
+            "variation_index": 1,
+            "variation_level": 0
+          },
+          {
+            "matrix_index": 0,
+            "raw_index": 4,
+            "source_index": 3,
+            "variation": {
+              "left": [
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 2,
+            "variation_level": 1
+          },
+          {
+            "matrix_index": 2,
+            "raw_index": 6,
+            "source_index": 5,
+            "variation": {
+              "left": [
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 2,
+            "variation_level": 1
+          },
+          {
+            "matrix_index": 0,
+            "raw_index": 10,
+            "source_index": 6,
+            "variation": {
+              "left": [
+                0,
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 4,
+            "variation_level": 2
+          },
+          {
+            "matrix_index": 1,
+            "raw_index": 11,
+            "source_index": 7,
+            "variation": {
+              "left": [
+                0,
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 4,
+            "variation_level": 2
+          },
+          {
+            "matrix_index": 1,
+            "raw_index": 17,
+            "source_index": 10,
+            "variation": {
+              "left": [
+                1,
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 6,
+            "variation_level": 2
+          },
+          {
+            "matrix_index": 0,
+            "raw_index": 19,
+            "source_index": 12,
+            "variation": {
+              "left": [
+                1,
+                2
+              ],
+              "right": []
+            },
+            "variation_index": 7,
+            "variation_level": 2
+          },
+          {
+            "matrix_index": 1,
+            "raw_index": 29,
+            "source_index": 16,
+            "variation": {
+              "left": [
+                1
+              ],
+              "right": [
+                1
+              ]
+            },
+            "variation_index": 10,
+            "variation_level": 2
+          },
+          {
+            "matrix_index": 0,
+            "raw_index": 31,
+            "source_index": 18,
+            "variation": {
+              "left": [
+                1
+              ],
+              "right": [
+                2
+              ]
+            },
+            "variation_index": 11,
+            "variation_level": 2
+          },
+          {
+            "matrix_index": 0,
+            "raw_index": 49,
+            "source_index": 26,
+            "variation": {
+              "left": [
+                0,
+                1,
+                2
+              ],
+              "right": []
+            },
+            "variation_index": 17,
+            "variation_level": 3
+          },
+          {
+            "matrix_index": 0,
+            "raw_index": 58,
+            "source_index": 29,
+            "variation": {
+              "left": [
+                1,
+                0,
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 20,
+            "variation_level": 3
+          },
+          {
+            "matrix_index": 1,
+            "raw_index": 62,
+            "source_index": 33,
+            "variation": {
+              "left": [
+                1,
+                0,
+                2
+              ],
+              "right": []
+            },
+            "variation_index": 21,
+            "variation_level": 3
+          },
+          {
+            "matrix_index": 2,
+            "raw_index": 99,
+            "source_index": 52,
+            "variation": {
+              "left": [
+                0,
+                1
+              ],
+              "right": [
+                2
+              ]
+            },
+            "variation_index": 33,
+            "variation_level": 3
+          }
+        ],
+        "resolvent_loop_equations": [
+          {
+            "equation": "-omega**2 + omega*t2*z + omega*t3*z**2 - omega*z - 2*omega__1 - p__0*t3 - t2 - t3*z + 1",
+            "equivalent_matrix_indices": [
+              0
+            ],
+            "equivalent_raw_source_indices": [
+              1
+            ],
+            "equivalent_variation_indices": [
+              1
+            ],
+            "matrix_index": 0,
+            "pre_symmetry_source_count": 1,
+            "pre_symmetry_source_indices": [
+              1
+            ],
+            "raw_source_index": 1,
+            "source_count": 1,
+            "source_index": 1,
+            "variation": {
+              "left": [],
+              "right": []
+            },
+            "variation_index": 1,
+            "variation_level": 0
+          },
+          {
+            "equation": "-omega*z + omega__1*t2 - 2*omega__1 + omega__1_1*t3 + 1",
+            "equivalent_matrix_indices": [
+              1,
+              2
+            ],
+            "equivalent_raw_source_indices": [
+              2,
+              3
+            ],
+            "equivalent_variation_indices": [
+              1
+            ],
+            "matrix_index": 1,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              2,
+              3
+            ],
+            "raw_source_index": 2,
+            "source_count": 2,
+            "source_index": 2,
+            "variation": {
+              "left": [],
+              "right": []
+            },
+            "variation_index": 1,
+            "variation_level": 0
+          },
+          {
+            "equation": "-omega*omega__1 + omega__1*t2*z + omega__1*t3*z**2 - omega__1*z - omega__1_1 - omega__1_2 - p__0*t2 - p__0*t3*z + p__0 - p__0_1*t3",
+            "equivalent_matrix_indices": [
+              0
+            ],
+            "equivalent_raw_source_indices": [
+              4,
+              7
+            ],
+            "equivalent_variation_indices": [
+              2,
+              3
+            ],
+            "matrix_index": 0,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              4,
+              7
+            ],
+            "raw_source_index": 4,
+            "source_count": 2,
+            "source_index": 3,
+            "variation": {
+              "left": [
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 2,
+            "variation_level": 1
+          },
+          {
+            "equation": "-omega__1*z - omega__1_1 + omega__1_1_2*t3 + omega__1_2*t2 - omega__1_2 + p__0",
+            "equivalent_matrix_indices": [
+              1,
+              2
+            ],
+            "equivalent_raw_source_indices": [
+              6,
+              8
+            ],
+            "equivalent_variation_indices": [
+              2,
+              3
+            ],
+            "matrix_index": 2,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              6,
+              8
+            ],
+            "raw_source_index": 6,
+            "source_count": 2,
+            "source_index": 5,
+            "variation": {
+              "left": [
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 2,
+            "variation_level": 1
+          },
+          {
+            "equation": "-omega*omega__1*z + omega*p__0 + omega__1*t2*z**2 + omega__1*t3*z**3 - omega__1*z**2 - omega__1 - omega__1_0_1 - omega__1_0_2 - p__0*t2*z - p__0*t3*z**2 + p__0*z - p__0_0_1*t3 - p__0_1*t2 - p__0_1*t3*z + p__0_1",
+            "equivalent_matrix_indices": [
+              0
+            ],
+            "equivalent_raw_source_indices": [
+              10,
+              13
+            ],
+            "equivalent_variation_indices": [
+              4,
+              5
+            ],
+            "matrix_index": 0,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              10,
+              13
+            ],
+            "raw_source_index": 10,
+            "source_count": 2,
+            "source_index": 6,
+            "variation": {
+              "left": [
+                0,
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 4,
+            "variation_level": 2
+          },
+          {
+            "equation": "-omega*p__0 - omega__1*z**2 + omega__1_0_1*t2 - omega__1_0_1 + omega__1_0_1_1*t3 - omega__1_0_2 + p__0*z + p__0_1",
+            "equivalent_matrix_indices": [
+              1,
+              2
+            ],
+            "equivalent_raw_source_indices": [
+              11,
+              15
+            ],
+            "equivalent_variation_indices": [
+              4,
+              5
+            ],
+            "matrix_index": 1,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              11,
+              15
+            ],
+            "raw_source_index": 11,
+            "source_count": 2,
+            "source_index": 7,
+            "variation": {
+              "left": [
+                0,
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 4,
+            "variation_level": 2
+          },
+          {
+            "equation": "-omega*p__0 - omega__1 - omega__1_1*z + omega__1_1_1*t2 - omega__1_1_1 + omega__1_1_1_1*t3 - omega__1_1_2 + p__0_0",
+            "equivalent_matrix_indices": [
+              1,
+              2
+            ],
+            "equivalent_raw_source_indices": [
+              17,
+              27
+            ],
+            "equivalent_variation_indices": [
+              6,
+              9
+            ],
+            "matrix_index": 1,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              17,
+              27
+            ],
+            "raw_source_index": 17,
+            "source_count": 2,
+            "source_index": 10,
+            "variation": {
+              "left": [
+                1,
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 6,
+            "variation_level": 2
+          },
+          {
+            "equation": "-omega*omega__1_2 - omega__1_1_2 + omega__1_2*t2*z + omega__1_2*t3*z**2 - omega__1_2*z - omega__1_2_1 - p__0_1*t2 - p__0_1*t3*z + p__0_1 - p__0_1_2*t3",
+            "equivalent_matrix_indices": [
+              0
+            ],
+            "equivalent_raw_source_indices": [
+              19,
+              22
+            ],
+            "equivalent_variation_indices": [
+              7,
+              8
+            ],
+            "matrix_index": 0,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              19,
+              22
+            ],
+            "raw_source_index": 19,
+            "source_count": 2,
+            "source_index": 12,
+            "variation": {
+              "left": [
+                1,
+                2
+              ],
+              "right": []
+            },
+            "variation_index": 7,
+            "variation_level": 2
+          },
+          {
+            "equation": "-2*omega__1 - omega__1_0_1 + omega__1_1_1*t2 - omega__1_1_1 + omega__1_1_1_1*t3 - omega__1_2_1",
+            "equivalent_matrix_indices": [
+              1,
+              2
+            ],
+            "equivalent_raw_source_indices": [
+              29,
+              39
+            ],
+            "equivalent_variation_indices": [
+              10,
+              13
+            ],
+            "matrix_index": 1,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              29,
+              36
+            ],
+            "raw_source_index": 29,
+            "source_count": 2,
+            "source_index": 16,
+            "variation": {
+              "left": [
+                1
+              ],
+              "right": [
+                1
+              ]
+            },
+            "variation_index": 10,
+            "variation_level": 2
+          },
+          {
+            "equation": "-omega__1**2 + omega__1_0_0_2*t3 + omega__1_0_2*t2 - omega__1_0_2 - 2*omega__1_1_2",
+            "equivalent_matrix_indices": [
+              0
+            ],
+            "equivalent_raw_source_indices": [
+              31,
+              34
+            ],
+            "equivalent_variation_indices": [
+              11,
+              12
+            ],
+            "matrix_index": 0,
+            "pre_symmetry_source_count": 1,
+            "pre_symmetry_source_indices": [
+              31
+            ],
+            "raw_source_index": 31,
+            "source_count": 2,
+            "source_index": 18,
+            "variation": {
+              "left": [
+                1
+              ],
+              "right": [
+                2
+              ]
+            },
+            "variation_index": 11,
+            "variation_level": 2
+          },
+          {
+            "equation": "-omega*omega__1_2*z + omega*p__0_1 - omega__1_0_1_2 - omega__1_0_2_1 + omega__1_2*t2*z**2 + omega__1_2*t3*z**3 - omega__1_2*z**2 - omega__1_2 - p__0_0_1_2*t3 - p__0_1*t2*z - p__0_1*t3*z**2 + p__0_1*z - p__0_1_2*t2 - p__0_1_2*t3*z + p__0_1_2",
+            "equivalent_matrix_indices": [
+              0
+            ],
+            "equivalent_raw_source_indices": [
+              49,
+              52
+            ],
+            "equivalent_variation_indices": [
+              17,
+              18
+            ],
+            "matrix_index": 0,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              46,
+              49
+            ],
+            "raw_source_index": 49,
+            "source_count": 2,
+            "source_index": 26,
+            "variation": {
+              "left": [
+                0,
+                1,
+                2
+              ],
+              "right": []
+            },
+            "variation_index": 17,
+            "variation_level": 3
+          },
+          {
+            "equation": "-omega*omega__1_0_1 - omega__1*p__0 + omega__1_0_1*t2*z + omega__1_0_1*t3*z**2 - omega__1_0_1*z - omega__1_0_1_1 - omega__1_0_1_2 - p__0_0_1*t2 - p__0_0_1*t3*z + p__0_0_1 - p__0_1_0_1*t3",
+            "equivalent_matrix_indices": [
+              0
+            ],
+            "equivalent_raw_source_indices": [
+              58,
+              79
+            ],
+            "equivalent_variation_indices": [
+              20,
+              27
+            ],
+            "matrix_index": 0,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              55,
+              76
+            ],
+            "raw_source_index": 58,
+            "source_count": 2,
+            "source_index": 29,
+            "variation": {
+              "left": [
+                1,
+                0,
+                1
+              ],
+              "right": []
+            },
+            "variation_index": 20,
+            "variation_level": 3
+          },
+          {
+            "equation": "-omega__1*z - omega__1_0_2*z - omega__1_0_2_1 + omega__1_0_2_2*t2 - omega__1_0_2_2 + omega__1_0_2_2_2*t3 + p__0 + p__0_1_2",
+            "equivalent_matrix_indices": [
+              1,
+              2
+            ],
+            "equivalent_raw_source_indices": [
+              62,
+              78
+            ],
+            "equivalent_variation_indices": [
+              21,
+              26
+            ],
+            "matrix_index": 1,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              59,
+              75
+            ],
+            "raw_source_index": 62,
+            "source_count": 2,
+            "source_index": 33,
+            "variation": {
+              "left": [
+                1,
+                0,
+                2
+              ],
+              "right": []
+            },
+            "variation_index": 21,
+            "variation_level": 3
+          },
+          {
+            "equation": "-omega__1*z - omega__1_0_0_2 - omega__1_0_1_2 + omega__1_0_2_2*t2 - omega__1_0_2_2 + omega__1_0_2_2_2*t3 + p__0",
+            "equivalent_matrix_indices": [
+              1,
+              2
+            ],
+            "equivalent_raw_source_indices": [
+              99,
+              101
+            ],
+            "equivalent_variation_indices": [
+              33,
+              34
+            ],
+            "matrix_index": 2,
+            "pre_symmetry_source_count": 2,
+            "pre_symmetry_source_indices": [
+              96,
+              98
+            ],
+            "raw_source_index": 99,
+            "source_count": 2,
+            "source_index": 52,
+            "variation": {
+              "left": [
+                0,
+                1
+              ],
+              "right": [
+                2
+              ]
+            },
+            "variation_index": 33,
+            "variation_level": 3
+          }
+        ],
+        "source_indices": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          10,
+          12,
+          16,
+          18,
+          26,
+          29,
+          33,
+          52
+        ],
+        "variation_count": 14,
+        "variations": [
+          {
+            "left": [],
+            "level": 0,
+            "matrix_index": 0,
+            "raw_index": 1,
+            "right": [],
+            "source_index": 1,
+            "variation_index": 1
+          },
+          {
+            "left": [],
+            "level": 0,
+            "matrix_index": 1,
+            "raw_index": 2,
+            "right": [],
+            "source_index": 2,
+            "variation_index": 1
+          },
+          {
+            "left": [
+              1
+            ],
+            "level": 1,
+            "matrix_index": 0,
+            "raw_index": 4,
+            "right": [],
+            "source_index": 3,
+            "variation_index": 2
+          },
+          {
+            "left": [
+              1
+            ],
+            "level": 1,
+            "matrix_index": 2,
+            "raw_index": 6,
+            "right": [],
+            "source_index": 5,
+            "variation_index": 2
+          },
+          {
+            "left": [
+              0,
+              1
+            ],
+            "level": 2,
+            "matrix_index": 0,
+            "raw_index": 10,
+            "right": [],
+            "source_index": 6,
+            "variation_index": 4
+          },
+          {
+            "left": [
+              0,
+              1
+            ],
+            "level": 2,
+            "matrix_index": 1,
+            "raw_index": 11,
+            "right": [],
+            "source_index": 7,
+            "variation_index": 4
+          },
+          {
+            "left": [
+              1,
+              1
+            ],
+            "level": 2,
+            "matrix_index": 1,
+            "raw_index": 17,
+            "right": [],
+            "source_index": 10,
+            "variation_index": 6
+          },
+          {
+            "left": [
+              1,
+              2
+            ],
+            "level": 2,
+            "matrix_index": 0,
+            "raw_index": 19,
+            "right": [],
+            "source_index": 12,
+            "variation_index": 7
+          },
+          {
+            "left": [
+              1
+            ],
+            "level": 2,
+            "matrix_index": 1,
+            "raw_index": 29,
+            "right": [
+              1
+            ],
+            "source_index": 16,
+            "variation_index": 10
+          },
+          {
+            "left": [
+              1
+            ],
+            "level": 2,
+            "matrix_index": 0,
+            "raw_index": 31,
+            "right": [
+              2
+            ],
+            "source_index": 18,
+            "variation_index": 11
+          },
+          {
+            "left": [
+              0,
+              1,
+              2
+            ],
+            "level": 3,
+            "matrix_index": 0,
+            "raw_index": 49,
+            "right": [],
+            "source_index": 26,
+            "variation_index": 17
+          },
+          {
+            "left": [
+              1,
+              0,
+              1
+            ],
+            "level": 3,
+            "matrix_index": 0,
+            "raw_index": 58,
+            "right": [],
+            "source_index": 29,
+            "variation_index": 20
+          },
+          {
+            "left": [
+              1,
+              0,
+              2
+            ],
+            "level": 3,
+            "matrix_index": 1,
+            "raw_index": 62,
+            "right": [],
+            "source_index": 33,
+            "variation_index": 21
+          },
+          {
+            "left": [
+              0,
+              1
+            ],
+            "level": 3,
+            "matrix_index": 2,
+            "raw_index": 99,
+            "right": [
+              2
+            ],
+            "source_index": 52,
+            "variation_index": 33
+          }
+        ]
+      },
+      "parameter_substitution": {
+        "t2": "2",
+        "t3": "3/2"
+      },
+      "seconds": 7.083962791948579,
+      "selected_backprojection_source_count": 14,
+      "selected_index_space": "post_symmetry_resolvent_equations",
+      "selected_original_indices": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        10,
+        12,
+        16,
+        18,
+        26,
+        29,
+        33,
+        52
+      ],
+      "selected_resolvent_count": 14,
+      "spectral_polynomial_from_scout": "144*omega**5 - 864*omega**4*z**2 - 720*omega**4*z - 456*omega**4 + 216*omega**3*p__0 + 1944*omega**3*z**4 + 3240*omega**3*z**3 + 3384*omega**3*z**2 + 1416*omega**3*z + 600*omega**3 - 972*omega**2*p__0*z**2 - 1296*omega**2*p__0*z - 864*omega**2*p__0 - 432*omega**2*p__0_1 - 1944*omega**2*z**6 - 4860*omega**2*z**5 - 7074*omega**2*z**4 - 5652*omega**2*z**3 - 3528*omega**2*z**2 - 992*omega**2*z - 384*omega**2 + 1458*omega*p__0*z**4 + 3888*omega*p__0*z**3 + 5184*omega*p__0*z**2 + 3456*omega*p__0*z + 972*omega*p__0 + 1296*omega*p__0_1*z**2 + 1728*omega*p__0_1*z + 1728*omega*p__0_1 + 432*omega*p__0_1_2 + 729*omega*z**8 + 2430*omega*z**7 + 4536*omega*z**6 + 5778*omega*z**5 + 5886*omega*z**4 + 4320*omega*z**3 + 1832*omega*z**2 + 44*omega*z - 376*omega - 270*p__0**2 - 729*p__0*z**6 - 2916*p__0*z**5 - 5832*p__0*z**4 - 6912*p__0*z**3 - 4914*p__0*z**2 - 1944*p__0*z - 88*p__0 - 972*p__0_1*z**4 - 2592*p__0_1*z**3 - 4320*p__0_1*z**2 - 3456*p__0_1*z - 1896*p__0_1 + 432*p__0_1_0_1 - 648*p__0_1_2*z**2 - 864*p__0_1_2*z - 864*p__0_1_2 - 729*z**7 - 2430*z**6 - 4536*z**5 - 4320*z**4 - 2322*z**3 + 594*z**2 + 1120*z + 808",
+      "subsets_tested": 20,
+      "symmetry_reduced": true,
+      "symmetry_reduced_correlator_count": 7,
+      "symmetry_reduced_resolvent_count": 64,
+      "upfront_symmetry_reduction": {
+        "applied": true,
+        "correlator_count": 7,
+        "input_correlator_count": 24,
+        "input_resolvent_count": 126,
+        "nontrivial_symmetry_count": 6,
+        "resolvent_count": 64,
+        "unknown_variable_count": 74
+      }
+    },
+    "parameter_substitution": {
+      "t2": "2",
+      "t3": "3/2"
+    },
+    "post_closure_count": 9,
+    "post_symmetry_correlator_count": 7,
+    "post_symmetry_resolvent_count": 64,
+    "resolvent_closure_status": "SkippedResultantOnlyLinearClosure",
+    "seconds": 7.083962791948579,
+    "solver_input_correlator_count": 24,
+    "solver_input_resolvent_count": 126,
+    "spectral_polynomial": "144*omega**5 - 864*omega**4*z**2 - 720*omega**4*z - 456*omega**4 + 216*omega**3*p__0 + 1944*omega**3*z**4 + 3240*omega**3*z**3 + 3384*omega**3*z**2 + 1416*omega**3*z + 600*omega**3 - 972*omega**2*p__0*z**2 - 1296*omega**2*p__0*z - 864*omega**2*p__0 - 432*omega**2*p__0_1 - 1944*omega**2*z**6 - 4860*omega**2*z**5 - 7074*omega**2*z**4 - 5652*omega**2*z**3 - 3528*omega**2*z**2 - 992*omega**2*z - 384*omega**2 + 1458*omega*p__0*z**4 + 3888*omega*p__0*z**3 + 5184*omega*p__0*z**2 + 3456*omega*p__0*z + 972*omega*p__0 + 1296*omega*p__0_1*z**2 + 1728*omega*p__0_1*z + 1728*omega*p__0_1 + 432*omega*p__0_1_2 + 729*omega*z**8 + 2430*omega*z**7 + 4536*omega*z**6 + 5778*omega*z**5 + 5886*omega*z**4 + 4320*omega*z**3 + 1832*omega*z**2 + 44*omega*z - 376*omega - 270*p__0**2 - 729*p__0*z**6 - 2916*p__0*z**5 - 5832*p__0*z**4 - 6912*p__0*z**3 - 4914*p__0*z**2 - 1944*p__0*z - 88*p__0 - 972*p__0_1*z**4 - 2592*p__0_1*z**3 - 4320*p__0_1*z**2 - 3456*p__0_1*z - 1896*p__0_1 + 432*p__0_1_0_1 - 648*p__0_1_2*z**2 - 864*p__0_1_2*z - 864*p__0_1_2 - 729*z**7 - 2430*z**6 - 4536*z**5 - 4320*z**4 - 2322*z**3 + 594*z**2 + 1120*z + 808",
+    "spectral_polynomial_degree_omega": 5,
+    "stop_before_final_eliminate": true,
+    "symmetry_applied": false
+  },
+  "symbolic_parameters": false,
+  "total_seconds": 7.613237707992084,
+  "use_symmetry": true,
+  "workflow": "numeric_scout_spectral_curve"
+}

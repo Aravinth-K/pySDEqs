@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Packaging / build artifacts
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Benchmark output and generated checkpoints
+.benchmarks/
+artifacts/
+/output/
+/potts-run.json
+*.ckpt
+*.pkl
+
+# Generated Wolfram data payloads
+wolfram/data/*/*.wl

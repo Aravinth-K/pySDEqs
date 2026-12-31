@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite loop_equations and include the commit used for your calculation."
+type: software
+title: loop_equations
+authors:
+  - name: Aravinth-K
+version: "0.1.0"
+license: MIT

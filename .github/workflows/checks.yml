@@ -1,0 +1,45 @@
+name: Checks
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install uv==0.9.7
+      - run: uv sync --locked --extra dev
+      - run: uv run --locked --extra dev ruff check loop_equations tests
+      - run: uv run --locked --extra dev mypy loop_equations
+      - run: uv run --locked --extra dev python -m pytest
+      - run: uv build
+      - name: Check the source distribution
+        run: |
+          mkdir "$RUNNER_TEMP/source"
+          tar -xzf dist/*.tar.gz -C "$RUNNER_TEMP/source" --strip-components=1
+          cd "$RUNNER_TEMP/source"
+          uv run --locked --extra test python -m pytest
+      - name: Reproduce fixed Potts from the installed wheel
+        run: |
+          uv venv "$RUNNER_TEMP/wheel"
+          python="$RUNNER_TEMP/wheel/bin/python"
+          uv export --locked --no-dev --no-emit-project --no-hashes -o "$RUNNER_TEMP/requirements.txt"
+          uv pip install --python "$python" -r "$RUNNER_TEMP/requirements.txt" dist/*.whl
+          uv run --locked --extra dev python -m loop_equations.benchmarks three_state_potts --spectral-curve > "$RUNNER_TEMP/checkout.json"
+          cd "$RUNNER_TEMP"
+          "$python" -I -m loop_equations.benchmarks three_state_potts --spectral-curve > run.json
+          "$python" -I - <<'PYTHON'
+          import json
+          from pathlib import Path
+          def curve(filename):
+              return json.loads(Path(filename).read_text())["solver_checkpoint"]["spectral_polynomial"]
+          assert curve("run.json") and curve("run.json") == curve("checkout.json")
+          PYTHON
+      - name: Run slow regressions on tags and manual runs
+        if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/')
+        run: uv run --locked --extra dev python -m pytest -m slow
